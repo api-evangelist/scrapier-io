@@ -238,23 +238,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.7** — strong · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 52.5** — developing · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
 | Discoverability | 65.0 |
-| Contract quality | 50.5 |
-| Contract governance | 79.1 |
-| Operational transparency | 45.3 |
-| Developer ergonomics | 49.3 |
-| Access clarity | 60.0 |
+| Contract quality | 53.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 47.4 |
+| Developer ergonomics | 44.6 |
+| Access clarity | 63.2 |
 
-**Agent readiness 59.4** — agent-ready (gated down from agent-native)
+**Agent readiness 52.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -263,7 +263,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
