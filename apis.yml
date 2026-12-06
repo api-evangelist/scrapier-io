@@ -1,0 +1,36 @@
+aid: scrapier-io
+name: Scrapier
+description: 'Scrapier is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/scrapier-io/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-05'
+modified: '2026-12-05'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://scrapier.io
+- type: Documentation
+  url: https://docs.scrapier.io/llms.txt
+x-submission-notes: 'Web scraping API for AI agents: 257 endpoints across 68 platforms, typed JSON over
+  REST, CLI and MCP. Own OpenAPI 3.0.3 https://api.scrapier.io/api/v2/openapi.json (370 paths, free, no
+  key); live endpoint catalog https://api.scrapier.io/api/v2/endpoints; docs https://docs.scrapier.io/llms.txt;
+  MCP https://mcp.scrapier.io/mcp (401 unauth, API key). Pricing https://scrapier.io/pricing (Hobby $49/150k
+  credits, Pro $129/500k, Scale $399/2.5M; free start; failed calls free). Scraped-data rule (Kin 12-04):
+  a general scraping tool, not a resale of one source''s data -- describe it honestly as scraping third-party
+  platforms. PII GUARDRAIL: many endpoints return social profiles (Instagram, LinkedIn, TikTok, X) --
+  never use a real person''s name, handle or profile as an example; placeholders only. Kin approved adding
+  2026-12-05.'
+x-submission-probe: root 200, invented path 404, llms.txt 200, pricing 200; api openapi.json 200 (370
+  paths); /endpoints 200; mcp 401
